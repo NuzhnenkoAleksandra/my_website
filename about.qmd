@@ -2,10 +2,6 @@
 title: "A tiger"
 ---
 
-About this site
-
-```{r}
-1 + 1
-```
+This is a tiger.
 
 \![Tiger\](imgs/tiger.jpg)

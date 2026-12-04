@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - imgs/
 
 website:
   title: "my_website"
