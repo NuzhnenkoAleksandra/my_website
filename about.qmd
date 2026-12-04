@@ -8,4 +8,4 @@ About this site
 1 + 1
 ```
 
-\![Tiger\](C:/Users/Aero/Desktop/tiger.jpg)
+\![Tiger\](imgs/tiger.jpg)
