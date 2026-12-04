@@ -1,11 +1,7 @@
 ---
-title: "my_website"
+title: "Zoo"
 ---
 
-This is a Quarto website.
+This is a zoo.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+Turn the pages to watch the animals.
